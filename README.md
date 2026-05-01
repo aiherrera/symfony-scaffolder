@@ -17,11 +17,11 @@ Agent skill for scaffolding production-ready **Symfony** bundles with modern PHP
 ### Clone this repository
 
 ```bash
-git clone https://github.com/<your-org-or-user>/symfony-scaffolder.git
+git clone https://github.com/aiherrera/symfony-scaffolder.git
 cd symfony-scaffolder
 ```
 
-Replace the URL with your fork or this repo once published.
+Use your fork URL instead if you contribute from a fork.
 
 ### Claude Code
 
