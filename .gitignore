@@ -1,0 +1,12 @@
+# Local / machine-specific agent config
+.claude/settings.local.json
+**/*.local.json
+
+# SpecStory / local history
+.specstory/
+
+# OS
+.DS_Store
+
+# Editor (optional noise — uncomment if you prefer not to commit VS Code settings)
+# .vscode/
